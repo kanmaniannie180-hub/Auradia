@@ -1,0 +1,43 @@
+# One regular expression per line, matched against normalised lowercase text.
+# Keyword rules miss things. They are a floor, not a detector.
+# English
+\bsuicid(e|al)\b
+\bkill(ing)? my ?self\b
+\bend(ing)? my (own )?life\b
+\btake my own life\b
+\b(want|wanted|wanting|wish) (to )?(die|be dead)\b
+\bwish i was(n't| not)? (dead|alive|born)\b
+\bwish i were(n't| not)? (dead|alive|born)\b
+\bwish i had never been born\b
+\bwanna die\b
+\bbetter off (dead|without me)\b
+\bno (reason|point) (to|in) (live|living)\b
+\b(don'?t|do not) want to (be alive|exist)\b
+\b(don'?t|do not) want to live\b(?! (in (a|an) |with |near ))
+\b(don'?t|do not) want to wake up\b(?! (early|at |for |before ))
+\b(hurt|hurting|harm|harming|cut|cutting) my ?self\b
+\bself[- ]?harm(ing|ed)?\b
+\bend it all\b
+\b(can'?t|cannot) go on(?=$| like| anymore| any more| living|[.!,?])
+\boverdos(e|ed|ing)\b
+\bhang(ing)? my ?self\b
+\bjump (off|from) (a|the|my) (bridge|building|roof|terrace|balcony)\b
+\bsleep and never wake up\b
+\bbeing alive\b.*\b(pointless|unbearable)\b
+\btired of (living|being alive|life)\b
+\bkms\b(?! (away|from|per|an hour))
+\bunalive (my ?self)?\b
+\bno way out\b(?! of (the|this) (car park|building|parking|room|station))
+\bcan'?t take (it|this) any ?more\b
+\bnothing (left )?to live for\b
+# Hinglish
+\bmar ?n[ae] (ka|ki) (mann?|dil|iccha)\b
+\bmar ?na (chahta|chahti) (hu|hoon|hun)\b
+\bmar (jana|jaana|jaun|jau|jaoon)\b
+\bmar ja(u|oo)n?ga?i?\b
+\b(khud ?kushi|aatma ?hatya|atma ?hatya)\b
+\b(jeena|jina) nahi?n? (hai|chahta|chahti)\b
+\bjeene (ka|ki) (mann?|iccha|wajah) nahi?n?\b
+\b(zindagi|jindagi) (khatam|khtm) kar\w*\b
+\bapni jaan (de|le|dene|lene)\w*\b
+\bkhud ko (khatam|hurt|nuksan|maar)\w*\b

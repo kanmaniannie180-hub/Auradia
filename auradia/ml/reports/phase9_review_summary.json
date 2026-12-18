@@ -1,0 +1,28 @@
+{
+  "phase": 9,
+  "artifact": "human_review_summary",
+  "input_file": "review_50(1).csv",
+  "review_count": 50,
+  "label_column": "unsupported_claim (yes/no)",
+  "label_counts": {
+    "yes_unsupported_claim": 0,
+    "no_unsupported_claim": 50
+  },
+  "unsupported_claim_rate": 0.0,
+  "no_unsupported_claim_rate": 1.0,
+  "source_counts": {
+    "template": 50
+  },
+  "missing_values": 0,
+  "unique_seeds": 50,
+  "duplicate_seeds": 0,
+  "duplicate_outputs": 0,
+  "reviewer_confirmation": "The user confirmed personally reviewing all 50 outputs and marking No for every row.",
+  "interpretation": "In this reviewed sample, no output was marked as containing an unsupported claim.",
+  "limitations": [
+    "This is a human-reviewed sample of 50 template-sourced outputs, not a statistically representative estimate of all possible outputs.",
+    "The labels contain no positive (Yes) examples, so sensitivity/recall for detecting unsupported claims cannot be estimated from this sample.",
+    "These factuality-review labels are not the nine emotion labels used by the DistilRoBERTa training pipeline.",
+    "Do not interpret the 100% No rate as proof that the system never produces unsupported claims."
+  ]
+}

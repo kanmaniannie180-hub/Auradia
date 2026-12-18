@@ -1,0 +1,56 @@
+{
+  "model": "tfidf-logreg",
+  "split": "GoEmotions test",
+  "n_train": 43410,
+  "n_test": 5427,
+  "macro_f1": 0.5634,
+  "mean_ece_before": 0.0205,
+  "mean_ece_after": 0.0161,
+  "per_label": {
+    "joy": {
+      "f1": 0.6889,
+      "ece": 0.0246,
+      "threshold": 0.18
+    },
+    "affection": {
+      "f1": 0.7662,
+      "ece": 0.0277,
+      "threshold": 0.24
+    },
+    "optimism_pride": {
+      "f1": 0.4669,
+      "ece": 0.0131,
+      "threshold": 0.23
+    },
+    "sadness": {
+      "f1": 0.5337,
+      "ece": 0.0108,
+      "threshold": 0.15
+    },
+    "anger": {
+      "f1": 0.5441,
+      "ece": 0.0213,
+      "threshold": 0.21
+    },
+    "anxiety": {
+      "f1": 0.5952,
+      "ece": 0.0062,
+      "threshold": 0.1
+    },
+    "curiosity_surprise": {
+      "f1": 0.4459,
+      "ece": 0.0151,
+      "threshold": 0.15
+    },
+    "confusion": {
+      "f1": 0.3849,
+      "ece": 0.0054,
+      "threshold": 0.12
+    },
+    "neutral": {
+      "f1": 0.6445,
+      "ece": 0.0209,
+      "threshold": 0.3
+    }
+  }
+}

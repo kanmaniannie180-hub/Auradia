@@ -1,0 +1,49 @@
+# Prewritten replies, matched by keyword. This is not a language model.
+- id: stressed
+  match: ['\b(stress|pressure|deadline|too much to do)']
+  link: /calm
+  replies:
+    - That sounds like a lot at once. Which one thing is pressing hardest?
+    - Try one slow breath out, longer than the breath in. What could wait until tomorrow?
+- id: overwhelmed
+  match: ['\boverwhelm', '\bcan''?t cope\b']
+  link: /calm
+  replies:
+    - Let's make it smaller. Name three things you can see around you. What is the next ten minutes for?
+    - You do not have to solve all of it now. Who could take one piece off you?
+- id: low
+  match: ['\b(low|sad|down|cry|crying|empty|hurt)\b']
+  link: /gratitude
+  replies:
+    - I'm sorry it feels heavy. What happened, if you want to say?
+    - Be as gentle with yourself as with a friend. Is there someone you could message today?
+- id: anxious
+  match: ['\b(anxious|anxiety|worried|worry|scared|nervous|panic)']
+  link: /calm
+  replies:
+    - Worry often runs ahead. What do you know for sure right now?
+    - Press your feet into the floor and count five breaths. Which part can you act on?
+- id: angry
+  match: ['\b(angry|annoyed|furious|frustrat|irritat)']
+  link: /ripple
+  replies:
+    - Something crossed a line for you. What was it?
+    - Before you reply to anyone, check the ripples. What result do you want?
+- id: tired
+  match: ['\b(tired|exhausted|drained|sleepy|can''?t sleep)']
+  link: /lessons
+  replies:
+    - Rest is a fair thing to need. How has your sleep been this week?
+    - What is one thing you can drop today?
+- id: lonely
+  match: ['\b(lonely|alone|nobody|no one)\b']
+  link: /journal
+  replies:
+    - Feeling alone is painful. Who is one person you could send a short hello to?
+    - What kind of company would feel good right now, a chat or just being near people?
+- id: good
+  match: ['\b(happy|good|great|excited|proud|calm|grateful|better)\b']
+  link: /gratitude
+  replies:
+    - I'm glad. What helped make it that way?
+    - Worth keeping. Would you like to put it on your gratitude wall?

@@ -1,0 +1,106 @@
+# Sample actions. `match` entries are regular expressions, checked in order.
+- id: harm
+  match: ['\b(hit|hurt|slap|punch|threaten|take revenge|get back at)\b']
+  verdict: rethink
+  good: [The anger is telling you something matters]
+  risks: [Someone could get hurt, It is very hard to undo, It may have serious consequences for you]
+  advice: Step away first. Put distance between you and them until the heat has passed.
+  question: Who could you talk to before you do anything?
+- id: lashing_out
+  match: ['\b(yell|shout|scream|insult|lose my temper|go off on|rage)', '\bangry (text|message)\b']
+  verdict: rethink
+  good: [The pressure gets out for a moment]
+  risks: [Words that are hard to take back, The real problem gets lost, Trust takes time to repair]
+  advice: Wait until your body has settled, then say what you need in one calm sentence.
+  question: What do you need underneath the anger?
+- id: quit
+  match: ['\b(quit|resign|drop out|give up)\b']
+  verdict: pause
+  good: [Relief from what is draining you, Room for something that suits you better]
+  risks: [Losing income or progress, Deciding on a bad day]
+  advice: Sleep on it, then write down what would need to change for you to stay.
+  question: Would you still choose this after a good week?
+- id: avoid
+  match: ['\b(ignore|avoid|ghost|block|silent treatment|stop replying|cut (him|her|them) off)']
+  verdict: pause
+  good: [Time to cool down, No argument today]
+  risks: [Distance can grow, They may not know why, The issue stays open]
+  advice: If you need space, say so and say for how long.
+  question: What are you afraid would happen if you talked?
+- id: apologise
+  match: ['\b(apologi[sz]e|say sorry|make amends|admit i was wrong)']
+  verdict: go
+  good: [Trust can start to repair, You stop carrying it alone]
+  risks: [They may need time before they accept it]
+  advice: Name what you did and do not add a "but".
+  question: Can you accept it if they are not ready yet?
+- id: confront
+  match: ['\b(confront|call (him|her|them) out|tell (him|her|them) the truth|speak up|be honest)']
+  verdict: pause
+  good: [A misunderstanding can clear, You respect your own feelings]
+  risks: [Short-term tension, They may get defensive]
+  advice: Do it in private and begin with how you felt, not what is wrong with them.
+  question: Are you calm enough to hear their side?
+- id: confess
+  match: ['\b(confess|tell (him|her|them) (how i feel|i like|i love)|propose)']
+  verdict: go
+  good: [Clarity instead of guessing, A chance to get closer]
+  risks: [They may not feel the same, Things may feel awkward for a while]
+  advice: Choose a quiet moment and leave them free to answer in their own time.
+  question: Which answer are you ready for?
+- id: boundary
+  match: ['\b(say no|set (a )?boundar|refuse|decline|turn (it|them) down)']
+  verdict: go
+  good: [More time and energy for you, People learn what works for you]
+  risks: [Someone may be disappointed]
+  advice: Keep it short. You do not need a long reason.
+  question: What will you say if they push?
+- id: ask_help
+  match: ['\b(ask for help|reach out|talk to (someone|a friend|my)|see a (counsellor|therapist))']
+  verdict: go
+  good: [You carry less alone, Someone may know a way you have not seen]
+  risks: [It can feel uncomfortable to start]
+  advice: One message is enough to begin.
+  question: Who has listened well before?
+- id: spend
+  match: ['\b(buy|spend|order|shopping|loan|borrow|invest|bet)\b']
+  verdict: pause
+  good: [A quick lift or something you have wanted]
+  risks: [Regret once the mood passes, Less money for what you need]
+  advice: Wait a day. If you still want it and can afford it, decide then.
+  question: Would you buy this on an ordinary day?
+- id: post
+  match: ['\b(post|tweet|story|status|upload)\b']
+  verdict: pause
+  good: [You feel heard]
+  risks: [Screenshots last, People you did not mean may see it]
+  advice: Write it as a private note first and reread it tomorrow.
+  question: Who is this really meant for?
+- id: late_night
+  match: ['\b(stay up|all night|skip sleep|one more episode)']
+  verdict: pause
+  good: [A few more hours for what you want]
+  risks: [A harder day tomorrow, Feelings often hit harder when tired]
+  advice: Set a stop time now and put the phone across the room then.
+  question: What can wait until morning?
+- id: move
+  match: ['\b(exercise|walk|run|gym|yoga|dance)\b']
+  verdict: go
+  good: [A break from your thoughts, Many people feel better afterwards]
+  risks: [Overdoing it when you are worn out]
+  advice: Start small. Ten minutes counts.
+  question: What movement do you actually enjoy?
+- id: kindness
+  match: ['\b(help (someone|my|a)|thank|compliment|surprise|volunteer|gift)']
+  verdict: go
+  good: [Closer connection, A good moment for both of you]
+  risks: [Stretching yourself too thin]
+  advice: Give what you can give without resenting it later.
+  question: Do you have the energy for this today?
+- id: study_work
+  match: ['\b(study|revise|finish (my|the)|apply for|start (my|the|a) (project|course))']
+  verdict: go
+  good: [Progress you can see, Less worry hanging over you]
+  risks: [Trying to do all of it at once]
+  advice: Pick the smallest first step and give it 20 minutes.
+  question: What is the first thing you would open?

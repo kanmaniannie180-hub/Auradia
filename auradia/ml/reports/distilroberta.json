@@ -1,0 +1,20 @@
+{
+  "model": "distilroberta-base",
+  "epochs": 3,
+  "macro_f1": 0.6277756112023839,
+  "per_label_f1": {
+    "joy": 0.7288461538461538,
+    "affection": 0.8093816631130064,
+    "optimism_pride": 0.5440414507772021,
+    "sadness": 0.6108108108108108,
+    "anger": 0.6181619256017505,
+    "anxiety": 0.6540284360189573,
+    "curiosity_surprise": 0.557429718875502,
+    "confusion": 0.4433249370277078,
+    "neutral": 0.6839554047503635
+  },
+  "mean_ece_before": 0.01556143339943409,
+  "mean_ece_after": 0.013197570481680005,
+  "journal_eval_skipped": "Journal CSV is a factuality-review dataset, not a nine-label emotion dataset.",
+  "journal_n": 50
+}

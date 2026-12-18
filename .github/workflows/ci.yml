@@ -1,0 +1,40 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env: {POSTGRES_USER: auradia, POSTGRES_PASSWORD: auradia, POSTGRES_DB: auradia_test}
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U auradia" --health-interval 3s --health-retries 20
+    defaults:
+      run: {working-directory: auradia/backend}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest -q
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run: {working-directory: auradia/frontend}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci
+      - run: npm run build
+  docker:
+    runs-on: ubuntu-latest
+    defaults:
+      run: {working-directory: auradia}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python make_env.py
+      - run: docker compose up -d --build
+      - run: curl --retry 20 --retry-delay 3 --retry-all-errors -f http://localhost:8000/health

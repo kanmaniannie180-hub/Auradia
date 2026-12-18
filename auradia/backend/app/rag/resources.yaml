@@ -1,0 +1,131 @@
+# Links seen in web search on 2026-12-16; summaries are our own words. Check each before release.
+- id: emm
+  title: "Every Mind Matters"
+  url: "https://www.nhs.uk/every-mind-matters/"
+  summary: "NHS starting point for looking after mental wellbeing, with pages on stress, low mood, anxiety and sleep."
+  tags: [health, anxiety, sadness]
+- id: mind-plan
+  title: "Make a Mind Plan"
+  url: "https://www.nhs.uk/oneyou/every-mind-matters/how-the-quiz-works/"
+  summary: "A short quiz that builds a personal list of self-help actions for stress, anxiety, sleep and mood."
+  tags: [anxiety, sadness, sleep]
+- id: issues
+  title: "Common mental health concerns"
+  url: "https://www.nhs.uk/every-mind-matters/mental-health-issues"
+  summary: "NHS overview of coping with stress, burnout, worry, low mood and trouble sleeping."
+  tags: [anxiety, sadness, sleep, work]
+- id: wellbeing-tips
+  title: "Mental wellbeing tips"
+  url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/"
+  summary: "Everyday ideas for feeling better, including meditation and techniques for handling worries."
+  tags: [hobbies, joy]
+- id: cbt
+  title: "Self-help CBT techniques"
+  url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/"
+  summary: "Practical techniques to notice and reframe unhelpful thoughts and to solve problems."
+  tags: [anxiety, sadness, confusion]
+- id: work-stress
+  title: "Work-related stress"
+  url: "https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/"
+  summary: "How to spot stress from your job, agree priorities with a manager and set boundaries around work time."
+  tags: [work, anxiety, anger]
+- id: causes
+  title: "What can affect your mental health"
+  url: "https://www.nhs.uk/oneyou/every-mind-matters/possible-causes/"
+  summary: "Covers loneliness, relationships, money worries and pressure at work, with places to find help."
+  tags: [money, friends, family, sadness]
+- id: breathing
+  title: "Breathing exercises for stress"
+  url: "https://nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress"
+  summary: "A calming breathing exercise that takes a few minutes and can be done anywhere, for stress, anxiety or panic."
+  tags: [anxiety, anger]
+- id: five-steps
+  title: "Five steps to mental wellbeing"
+  url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing"
+  summary: "Five habits that support wellbeing, including connecting with people, being active and helping others."
+  tags: [friends, exercise, hobbies, joy, optimism_pride]
+- id: audio
+  title: "Mental wellbeing audio guides"
+  url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/mental-wellbeing-audio-guides/"
+  summary: "Listen to short audio guides aimed at lifting your mood."
+  tags: [sadness]
+- id: self-help
+  title: "NHS self-help hub"
+  url: "https://www.nhs.uk/mental-health/self-help/"
+  summary: "Tips, tools and activities for improving mood and stress, plus ways to find therapy and support groups."
+  tags: [health, sadness]
+- id: student
+  title: "Student stress"
+  url: "https://www.nhs.uk/conditions/stress-anxiety-depression/student-stress/"
+  summary: "Stress for students around study and exams, and when to get help."
+  tags: [study, anxiety]
+- id: student-help
+  title: "Help for young adults and students"
+  url: "https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students"
+  summary: "Links on student stress, preparing for exams, counselling and bereavement."
+  tags: [study, sadness]
+- id: exam
+  title: "Exam stress"
+  url: "https://www.mind.org.uk/for-young-people/feelings-and-experiences/exam-stress/"
+  summary: "The charity Mind on why exams and waiting for results feel stressful, with coping ideas."
+  tags: [study, anxiety]
+- id: sleep
+  title: "How to fall asleep faster"
+  url: "https://www.nhsinform.scot/mind-to-mind/sleeping-better/how-to-fall-asleep-faster"
+  summary: "Ideas for drifting off, with a guide on sleep problems and insomnia and relaxing audio."
+  tags: [sleep]
+- id: relax-tips
+  title: "Tips for breathing and relaxation"
+  url: "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/tips-for-doing-breathing-and-relaxation-exercises"
+  summary: "How and where to practise relaxation exercises so they become a daily routine."
+  tags: [anxiety, sleep, health]
+- id: problem
+  title: "Problem solving guide"
+  url: "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-self-help-guides/problem-solving-self-help-guide"
+  summary: "A step-by-step CBT-based workbook for when problems feel too big to start on."
+  tags: [confusion, work, money, study]
+- id: who-stress
+  title: "Stress: questions and answers"
+  url: "https://www.who.int/news-room/questions-and-answers/item/stress"
+  summary: "WHO explains what stress does to mind and body and suggests routine, rest and staying in touch with people."
+  tags: [anxiety, health, family, friends]
+- id: who-guide
+  title: "Doing What Matters in Times of Stress"
+  url: "https://www.who.int/westernpacific/publications/i/item/9789240003927"
+  summary: "WHO's illustrated guide with a few minutes a day of skills for coping with adversity and difficult thoughts."
+  tags: [anxiety, anger, sadness]
+- id: who-activity
+  title: "Physical activity"
+  url: "https://www.who.int/News-Room/Fact-Sheets/Detail/Physical-Activity"
+  summary: "WHO on the health benefits of moving more and why any amount of exercise counts."
+  tags: [exercise, health]
+- id: who-diet
+  title: "Everyday actions for better health"
+  url: "https://www.who.int/europe/news-room/fact-sheets/item/a-healthy-lifestyle---who-recommendations"
+  summary: "WHO recommendations on a balanced diet and other healthy daily habits."
+  tags: [health]
+- id: who-mental
+  title: "Mental health fact sheet"
+  url: "https://www.who.int/mediacentre/factsheets/fs220/en/"
+  summary: "WHO on what shapes mental health, including community ties, decent work and safe surroundings."
+  tags: [work, family, friends]
+- id: money
+  title: "Worries about money and stress"
+  url: "https://www.nhs.uk/conditions/stress-anxiety-depression/understanding-stress/"
+  summary: "Understanding causes of stress such as bills, borrowing, unemployment and family difficulties."
+  tags: [money, family, anxiety]
+- id: loneliness
+  title: "Five ways to wellbeing and connection"
+  url: "https://www.nhs.uk/conditions/stress-anxiety-depression/improve-mental-wellbeing/"
+  summary: "How good relationships build belonging, and ways to connect with other people when you feel lonely."
+  tags: [friends, family, sadness, affection]
+- id: anger
+  title: "Managing anger and other self-help guides"
+  url: "https://www.nhsinform.scot/healthy-living/mental-wellbeing/page/5"
+  summary: "NHS inform collection with CBT-based help for anger, plus learning and mindfulness."
+  tags: [anger, hobbies]
+- id: teen-anger
+  title: "Coping with anger and loss"
+  url: "https://merseycare.nhs.uk/young-people-wellbeing"
+  summary: "Ways to cope with anger, worry and grief, such as talking to someone, music, writing and sport."
+  tags: [anger, sadness, hobbies]

@@ -1,0 +1,48 @@
+x-backend: &backend
+  build: ./backend
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+psycopg://auradia:${POSTGRES_PASSWORD}@db:5432/auradia
+    REDIS_URL: redis://redis:6379/0
+    MODEL_PATH: /models/baseline.joblib
+  volumes:
+    - ./ml/models:/models:ro
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: auradia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: auradia
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U auradia"]
+      interval: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      retries: 20
+  api:
+    <<: *backend
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  worker:
+    <<: *backend
+    command: arq app.worker.WorkerSettings
+    depends_on:
+      api: {condition: service_started}
+  web:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on:
+      api: {condition: service_started}
+
+volumes:
+  pgdata:

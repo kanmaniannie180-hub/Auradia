@@ -1,0 +1,11 @@
+{
+  "queries": 30,
+  "precision_at_3": {
+    "text": 0.4,
+    "vector": 0.378,
+    "hybrid": 0.4
+  },
+  "best_possible": 0.622,
+  "labels_by": "Claude, not yet reviewed by a person",
+  "vector_method": "TF-IDF + SVD (not a neural embedding)"
+}
