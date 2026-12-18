@@ -242,7 +242,6 @@ auradia/
 
 💜 Built by **Annie Darling Kanmani**
 
-*Developed with AI-assisted coding (Claude).*
 *Auradia is a wellbeing journal, not a medical or therapy service. In India, call Tele-MANAS **14416**, or **112** in an emergency.*
 
 </div>
